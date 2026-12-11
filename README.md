@@ -1,2 +1,2 @@
-# InteliLoad
+# inteliload-shortener
 Shortener App InteliLoader!
